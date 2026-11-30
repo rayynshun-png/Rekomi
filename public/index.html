@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Komik Reader</title>
+  <meta name="theme-color" content="#0E1120">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">K</span>
+      <span>Komik Reader</span>
+    </a>
+    <form id="search-form" role="search">
+      <select id="source" aria-label="Sumber komik"></select>
+      <input id="q" type="search" placeholder="Cari judul komik…" autocomplete="off" aria-label="Cari judul komik">
+      <button type="submit">Cari</button>
+    </form>
+  </header>
+
+  <main id="view" aria-live="polite"></main>
+
+  <footer class="site-footer" id="site-footer">
+    <p>Proyek belajar. Konten komik milik pemiliknya masing-masing.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
